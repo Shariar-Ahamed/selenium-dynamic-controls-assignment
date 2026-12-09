@@ -3,7 +3,6 @@
 > **Course:** AI-Driven Software Quality Assurance (Manual & Automation Testing) — Module 07  
 > **Target Application:** [The Internet — Dynamic Controls](https://the-internet.herokuapp.com/dynamic_controls)  
 > **Tech Stack:** Node.js (`v24.14.0`), JavaScript (CommonJS), Selenium WebDriver (`^4.51.0`), Mocha (`^12.0.3`)  
-> **Course Portfolio Repo:** [Shariar-Ahamed/ai-driven-sqa-manual-and-automation-testing](https://github.com/Shariar-Ahamed/ai-driven-sqa-manual-and-automation-testing)
 
 ---
 
